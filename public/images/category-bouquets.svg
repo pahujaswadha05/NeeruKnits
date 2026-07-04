@@ -1,0 +1,48 @@
+<svg width="600" height="450" viewBox="0 0 600 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bouquetsBg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1D9D4"/>
+      <stop offset="100%" stop-color="#FBE3D2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bouquetsBg)"/>
+
+  <!-- pot -->
+  <path d="M240 330 L360 330 L345 400 L255 400 Z" fill="#B9807A"/>
+  <ellipse cx="300" cy="330" rx="60" ry="14" fill="#D9A6A0"/>
+
+  <!-- stems -->
+  <path d="M300 330 Q290 250 270 190" stroke="#7E9470" stroke-width="5" fill="none"/>
+  <path d="M300 330 Q300 240 300 160" stroke="#7E9470" stroke-width="5" fill="none"/>
+  <path d="M300 330 Q310 250 335 195" stroke="#7E9470" stroke-width="5" fill="none"/>
+
+  <!-- flowers -->
+  <g transform="translate(270,180)">
+    <ellipse cx="0" cy="-19" rx="13" ry="19" fill="#D9A6A0"/>
+    <ellipse cx="0" cy="19" rx="13" ry="19" fill="#D9A6A0"/>
+    <ellipse cx="-19" cy="0" rx="19" ry="13" fill="#D9A6A0"/>
+    <ellipse cx="19" cy="0" rx="19" ry="13" fill="#D9A6A0"/>
+    <circle r="12" fill="#B9807A"/>
+  </g>
+  <g transform="translate(300,145)">
+    <ellipse cx="0" cy="-22" rx="15" ry="22" fill="#F0C6AE"/>
+    <ellipse cx="0" cy="22" rx="15" ry="22" fill="#F0C6AE"/>
+    <ellipse cx="-22" cy="0" rx="22" ry="15" fill="#F0C6AE"/>
+    <ellipse cx="22" cy="0" rx="22" ry="15" fill="#F0C6AE"/>
+    <circle r="14" fill="#D89060"/>
+  </g>
+  <g transform="translate(335,185)">
+    <ellipse cx="0" cy="-16" rx="11" ry="16" fill="#C7C0E0"/>
+    <ellipse cx="0" cy="16" rx="11" ry="16" fill="#C7C0E0"/>
+    <ellipse cx="-16" cy="0" rx="16" ry="11" fill="#C7C0E0"/>
+    <ellipse cx="16" cy="0" rx="16" ry="11" fill="#C7C0E0"/>
+    <circle r="10" fill="#9B8FC4"/>
+  </g>
+
+  <!-- bow on pot -->
+  <g transform="translate(300,325)">
+    <ellipse cx="-14" cy="0" rx="16" ry="10" fill="#A9BC9B" transform="rotate(-20 -14 0)"/>
+    <ellipse cx="14" cy="0" rx="16" ry="10" fill="#A9BC9B" transform="rotate(20 14 0)"/>
+    <circle r="6" fill="#7E9470"/>
+  </g>
+</svg>

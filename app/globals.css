@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbf7f0;
+  --foreground: #4a3f3a;
+
+  --color-ivory: #fbf7f0;
+  --color-ivory-dark: #f2e9dc;
+  --color-rose: #d9a6a0;
+  --color-rose-light: #f1d9d4;
+  --color-rose-dark: #b9807a;
+  --color-lavender: #c7c0e0;
+  --color-lavender-light: #e7e3f4;
+  --color-sage: #a9bc9b;
+  --color-sage-light: #dce6d3;
+  --color-sage-dark: #7e9470;
+  --color-peach: #f0c6ae;
+  --color-peach-light: #fbe3d2;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-ivory: var(--color-ivory);
+  --color-ivory-dark: var(--color-ivory-dark);
+  --color-rose: var(--color-rose);
+  --color-rose-light: var(--color-rose-light);
+  --color-rose-dark: var(--color-rose-dark);
+  --color-lavender: var(--color-lavender);
+  --color-lavender-light: var(--color-lavender-light);
+  --color-sage: var(--color-sage);
+  --color-sage-light: var(--color-sage-light);
+  --color-sage-dark: var(--color-sage-dark);
+  --color-peach: var(--color-peach);
+  --color-peach-light: var(--color-peach-light);
+
+  --font-heading: var(--font-playfair), "Playfair Display", serif;
+  --font-body: var(--font-dmsans), "DM Sans", sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}

@@ -1,0 +1,36 @@
+<svg width="600" height="760" viewBox="0 0 600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="600" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCE6D3"/>
+      <stop offset="100%" stop-color="#E7E3F4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#g5)"/>
+
+  <!-- desk line -->
+  <rect x="60" y="580" width="480" height="16" fill="#D9C6A8" opacity="0.7"/>
+
+  <!-- tail -->
+  <path d="M400 480 Q450 500 440 550" stroke="#A9BC9B" stroke-width="18" stroke-linecap="round" fill="none"/>
+
+  <!-- body -->
+  <ellipse cx="300" cy="470" rx="120" ry="80" fill="#A9BC9B"/>
+
+  <!-- spikes -->
+  <path d="M240 400 L260 360 L280 400 Z" fill="#7E9470"/>
+  <path d="M285 390 L305 348 L325 390 Z" fill="#7E9470"/>
+  <path d="M330 400 L350 362 L370 400 Z" fill="#7E9470"/>
+
+  <!-- legs -->
+  <ellipse cx="240" cy="560" rx="26" ry="16" fill="#7E9470"/>
+  <ellipse cx="360" cy="560" rx="26" ry="16" fill="#7E9470"/>
+
+  <!-- head -->
+  <ellipse cx="180" cy="440" rx="70" ry="60" fill="#A9BC9B"/>
+  <ellipse cx="130" cy="450" rx="30" ry="20" fill="#A9BC9B"/>
+
+  <!-- eye + smile -->
+  <circle cx="150" cy="425" r="9" fill="#4A3F3A"/>
+  <path d="M120 460 Q140 472 160 462" stroke="#4A3F3A" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <circle cx="165" cy="450" r="10" fill="#F0C6AE" opacity="0.6"/>
+</svg>

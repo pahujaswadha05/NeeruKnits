@@ -1,0 +1,65 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF7F0"/>
+      <stop offset="100%" stop-color="#FBE3D2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#heroBg)"/>
+
+  <!-- soft bokeh -->
+  <circle cx="150" cy="620" r="140" fill="#F1D9D4" opacity="0.35"/>
+  <circle cx="1080" cy="640" r="120" fill="#DCE6D3" opacity="0.35"/>
+  <circle cx="1000" cy="140" r="90" fill="#E7E3F4" opacity="0.4"/>
+
+  <!-- small flowers, top left -->
+  <g transform="translate(150,130)">
+    <ellipse cx="0" cy="-22" rx="16" ry="22" fill="#F0C6AE"/>
+    <ellipse cx="0" cy="22" rx="16" ry="22" fill="#F0C6AE"/>
+    <ellipse cx="-22" cy="0" rx="22" ry="16" fill="#F0C6AE"/>
+    <ellipse cx="22" cy="0" rx="22" ry="16" fill="#F0C6AE"/>
+    <circle cx="0" cy="0" r="14" fill="#B9807A"/>
+    <path d="M0 30 Q -6 55 -20 65" stroke="#A9BC9B" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- small flower, top right -->
+  <g transform="translate(1040,160)">
+    <ellipse cx="0" cy="-18" rx="13" ry="18" fill="#D9A6A0"/>
+    <ellipse cx="0" cy="18" rx="13" ry="18" fill="#D9A6A0"/>
+    <ellipse cx="-18" cy="0" rx="18" ry="13" fill="#D9A6A0"/>
+    <ellipse cx="18" cy="0" rx="18" ry="13" fill="#D9A6A0"/>
+    <circle cx="0" cy="0" r="11" fill="#7E9470"/>
+  </g>
+
+  <!-- basket -->
+  <path d="M470 650 L730 650 L700 785 L500 785 Z" fill="#B9807A"/>
+  <path d="M470 650 L730 650 L724 668 L476 668 Z" fill="#D9A6A0"/>
+  <line x1="486" y1="690" x2="714" y2="690" stroke="#F1D9D4" stroke-width="4" opacity="0.6"/>
+  <line x1="490" y1="720" x2="710" y2="720" stroke="#F1D9D4" stroke-width="4" opacity="0.6"/>
+  <line x1="494" y1="750" x2="706" y2="750" stroke="#F1D9D4" stroke-width="4" opacity="0.6"/>
+  <ellipse cx="600" cy="650" rx="130" ry="18" fill="#C7876F"/>
+
+  <!-- yarn balls -->
+  <g>
+    <circle cx="540" cy="590" r="58" fill="#D9A6A0"/>
+    <path d="M495 570 Q540 610 585 565" stroke="#B9807A" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M490 600 Q540 630 590 600" stroke="#B9807A" stroke-width="3" fill="none" opacity="0.6"/>
+  </g>
+  <g>
+    <circle cx="635" cy="565" r="48" fill="#A9BC9B"/>
+    <path d="M598 550 Q635 585 672 548" stroke="#7E9470" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M594 575 Q635 598 676 573" stroke="#7E9470" stroke-width="3" fill="none" opacity="0.6"/>
+  </g>
+  <g>
+    <circle cx="715" cy="600" r="52" fill="#C7C0E0"/>
+    <path d="M676 585 Q715 620 754 582" stroke="#9B8FC4" stroke-width="3" fill="none" opacity="0.5"/>
+    <path d="M672 608 Q715 632 758 606" stroke="#9B8FC4" stroke-width="3" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- loose thread trailing into basket -->
+  <path d="M540 648 Q560 690 520 720 Q495 745 540 770" stroke="#B9807A" stroke-width="3" fill="none" opacity="0.7"/>
+
+  <!-- crochet hook -->
+  <path d="M715 550 L860 430" stroke="#B9807A" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M860 430 Q885 410 872 388 Q860 370 840 385" stroke="#B9807A" stroke-width="7" stroke-linecap="round" fill="none"/>
+</svg>

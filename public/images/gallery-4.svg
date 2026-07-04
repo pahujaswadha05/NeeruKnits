@@ -1,0 +1,24 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2E9DC"/>
+      <stop offset="100%" stop-color="#FBE3D2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="500" fill="url(#g4)"/>
+
+  <!-- stack of books -->
+  <rect x="160" y="330" width="290" height="34" rx="4" fill="#A9BC9B"/>
+  <rect x="180" y="296" width="250" height="34" rx="4" fill="#C7C0E0"/>
+  <rect x="200" y="262" width="210" height="34" rx="4" fill="#D9A6A0"/>
+
+  <!-- bookmark ribbon poking out -->
+  <path d="M340 130 L390 130 L390 280 L365 255 L340 280 Z" fill="#B9807A"/>
+  <g transform="translate(365,175)">
+    <ellipse cx="0" cy="-10" rx="7" ry="10" fill="#F1D9D4"/>
+    <ellipse cx="0" cy="10" rx="7" ry="10" fill="#F1D9D4"/>
+    <ellipse cx="-10" cy="0" rx="10" ry="7" fill="#F1D9D4"/>
+    <ellipse cx="10" cy="0" rx="10" ry="7" fill="#F1D9D4"/>
+    <circle r="6" fill="#7E9470"/>
+  </g>
+</svg>

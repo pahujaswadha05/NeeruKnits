@@ -1,0 +1,36 @@
+<svg width="600" height="450" viewBox="0 0 600 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="creaturesBg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7E3F4"/>
+      <stop offset="100%" stop-color="#DCE6D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#creaturesBg)"/>
+
+  <!-- tail -->
+  <path d="M420 300 Q470 280 460 240" stroke="#D9A6A0" stroke-width="22" stroke-linecap="round" fill="none"/>
+
+  <!-- body -->
+  <ellipse cx="300" cy="300" rx="95" ry="80" fill="#D9A6A0"/>
+
+  <!-- ears -->
+  <circle cx="235" cy="165" r="42" fill="#D9A6A0"/>
+  <circle cx="365" cy="165" r="42" fill="#D9A6A0"/>
+  <circle cx="235" cy="170" r="22" fill="#F1D9D4"/>
+  <circle cx="365" cy="170" r="22" fill="#F1D9D4"/>
+
+  <!-- head -->
+  <circle cx="300" cy="210" r="92" fill="#E4BAB2"/>
+
+  <!-- feet -->
+  <ellipse cx="250" cy="378" rx="30" ry="18" fill="#D9A6A0"/>
+  <ellipse cx="350" cy="378" rx="30" ry="18" fill="#D9A6A0"/>
+
+  <!-- face -->
+  <circle cx="265" cy="205" r="10" fill="#4A3F3A"/>
+  <circle cx="335" cy="205" r="10" fill="#4A3F3A"/>
+  <ellipse cx="300" cy="235" rx="14" ry="10" fill="#B9807A"/>
+  <path d="M270 255 Q300 275 330 255" stroke="#4A3F3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="248" cy="230" r="12" fill="#F0C6AE" opacity="0.7"/>
+  <circle cx="352" cy="230" r="12" fill="#F0C6AE" opacity="0.7"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg width="600" height="450" viewBox="0 0 600 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="flowersBg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCE6D3"/>
+      <stop offset="100%" stop-color="#FBF7F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#flowersBg)"/>
+
+  <!-- background small flowers -->
+  <g transform="translate(130,110)" opacity="0.7">
+    <ellipse cx="0" cy="-16" rx="11" ry="16" fill="#F1D9D4"/>
+    <ellipse cx="0" cy="16" rx="11" ry="16" fill="#F1D9D4"/>
+    <ellipse cx="-16" cy="0" rx="16" ry="11" fill="#F1D9D4"/>
+    <ellipse cx="16" cy="0" rx="16" ry="11" fill="#F1D9D4"/>
+    <circle r="9" fill="#D9A6A0"/>
+  </g>
+  <g transform="translate(470,320)" opacity="0.7">
+    <ellipse cx="0" cy="-14" rx="10" ry="14" fill="#F1D9D4"/>
+    <ellipse cx="0" cy="14" rx="10" ry="14" fill="#F1D9D4"/>
+    <ellipse cx="-14" cy="0" rx="14" ry="10" fill="#F1D9D4"/>
+    <ellipse cx="14" cy="0" rx="14" ry="10" fill="#F1D9D4"/>
+    <circle r="8" fill="#D9A6A0"/>
+  </g>
+
+  <!-- stem -->
+  <path d="M300 260 Q292 330 300 400" stroke="#7E9470" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M300 320 Q325 330 335 355" stroke="#7E9470" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="335" cy="360" rx="18" ry="10" fill="#A9BC9B" transform="rotate(20 335 360)"/>
+
+  <!-- main flower -->
+  <g transform="translate(300,190)">
+    <ellipse cx="0" cy="-52" rx="34" ry="48" fill="#D9A6A0"/>
+    <ellipse cx="0" cy="52" rx="34" ry="48" fill="#D9A6A0"/>
+    <ellipse cx="-52" cy="0" rx="48" ry="34" fill="#D9A6A0"/>
+    <ellipse cx="52" cy="0" rx="48" ry="34" fill="#D9A6A0"/>
+    <ellipse cx="-37" cy="-37" rx="40" ry="28" fill="#E4BAB2" transform="rotate(-45 -37 -37)"/>
+    <ellipse cx="37" cy="-37" rx="40" ry="28" fill="#E4BAB2" transform="rotate(45 37 -37)"/>
+    <ellipse cx="-37" cy="37" rx="40" ry="28" fill="#E4BAB2" transform="rotate(45 -37 37)"/>
+    <ellipse cx="37" cy="37" rx="40" ry="28" fill="#E4BAB2" transform="rotate(-45 37 37)"/>
+    <circle r="30" fill="#B9807A"/>
+    <circle r="30" fill="none" stroke="#8F6058" stroke-width="2" opacity="0.5"/>
+  </g>
+</svg>

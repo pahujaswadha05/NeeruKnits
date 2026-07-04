@@ -1,0 +1,38 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="portraitBg" x1="0" y1="0" x2="500" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7E3F4"/>
+      <stop offset="100%" stop-color="#F1D9D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" rx="24" fill="url(#portraitBg)"/>
+  <circle cx="250" cy="250" r="190" fill="#FBF7F0" opacity="0.55"/>
+
+  <!-- shoulders / shawl -->
+  <path d="M120 470 Q140 330 250 320 Q360 330 380 470 Z" fill="#D9A6A0"/>
+  <path d="M120 470 Q140 330 250 320 Q360 330 380 470" stroke="#B9807A" stroke-width="4" fill="none" opacity="0.5"/>
+
+  <!-- neck -->
+  <rect x="228" y="270" width="44" height="50" rx="18" fill="#E9C6B8"/>
+
+  <!-- head -->
+  <circle cx="250" cy="215" r="86" fill="#EFCBB9"/>
+
+  <!-- hair bun + hairline -->
+  <path d="M166 205 Q160 120 250 118 Q340 120 334 205 Q334 150 250 148 Q166 150 166 205 Z" fill="#7E7167"/>
+  <circle cx="250" cy="108" r="30" fill="#7E7167"/>
+
+  <!-- glasses -->
+  <circle cx="215" cy="222" r="26" fill="none" stroke="#4A3F3A" stroke-width="5"/>
+  <circle cx="285" cy="222" r="26" fill="none" stroke="#4A3F3A" stroke-width="5"/>
+  <line x1="241" y1="222" x2="259" y2="222" stroke="#4A3F3A" stroke-width="5"/>
+
+  <!-- gentle smile -->
+  <path d="M226 262 Q250 278 274 262" stroke="#4A3F3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+  <!-- crochet hook + yarn near hands -->
+  <circle cx="250" cy="430" r="34" fill="#A9BC9B"/>
+  <path d="M222 415 Q250 445 278 412" stroke="#7E9470" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M280 420 L330 380" stroke="#B9807A" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M330 380 Q345 368 337 355 Q329 344 316 353" stroke="#B9807A" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>
